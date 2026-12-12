@@ -1,0 +1,47 @@
+body{
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+
+
+.container{
+   
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    width: 350px;
+    min-height: 250px;
+    gap: 15px;
+    padding: 20px;
+    background-color: black;
+   
+   
+}
+
+.container h2{
+    color: white
+}
+
+#main-value{
+    color: grey;
+    height: 100px;
+    margin: 0;
+    display: flex;
+    line-height: 1;
+    align-items: center;
+    justify-content: center;
+    font-size: 80px;    
+   
+}
+
+button{
+    width: 50px;
+    height: 35px;
+}
+
+#reset-btn{
+    width: 100px;
+}
