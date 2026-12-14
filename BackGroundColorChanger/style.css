@@ -1,0 +1,44 @@
+*{
+    margin: auto;
+    padding: 0px;
+}
+
+
+body{
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border: 1px solid red;
+}
+
+
+.container{
+    border: 1.5px solid black;
+    min-height: 200px;
+    min-width: 250px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    background-color: rgba(0, 0, 0, 0.842);
+    border-radius: 10px;
+    
+}
+
+.container > * {
+    margin: 0;
+}
+
+
+button{
+    min-width: 158px;
+    min-height: 35px;
+    font-size: larger;
+    background-color: ;
+}
+
+h2{
+    color: white;
+}
