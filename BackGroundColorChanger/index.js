@@ -2,7 +2,7 @@ const button = document.querySelector('button');
 const BackGroundColor = document.querySelector('body');
 const colorName = document.querySelector('h2');
 let colorValue = '';
-let newColorValue = '';
+
 
 
 
@@ -33,3 +33,6 @@ function changeColor(){
      
     return `rgb(${red}, ${green}, ${blue})`;
 }
+
+
+
