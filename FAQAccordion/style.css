@@ -1,0 +1,64 @@
+body{
+
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+}
+
+
+
+.container{
+    
+    background-color: #121314;
+    border: 3px solid  #317971;
+    width: 450px;
+    
+    border-radius: 18px;
+    padding-left: 20px;
+    padding-right: 23px;
+
+
+    
+}
+
+
+.inner-cont{
+    border-bottom: 1px solid #2d4240;
+    background-color: #121314;
+    color: #c3c1bd;
+    display: flex;
+    justify-content: space-between;
+    padding: 5px;
+    align-items: center;
+    
+    
+
+
+}
+
+
+
+#inner-cont-top{
+    border-top-left-radius: 18px;
+    border-top-right-radius: 18px;
+}
+
+#inner-cont-bottom{
+
+  
+    border-radius: 0px;
+
+}
+
+.inverted-btn{
+    width: 0;
+    height: 0;
+
+ 
+
+    background: none;
+    padding: 0;
+    cursor: pointer;
+}
